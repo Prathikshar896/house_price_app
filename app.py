@@ -11,7 +11,7 @@ def load_model():
 model = load_model()
 
 st.title("House Price Predictor")
-st.write("Slider-a move panna price udane update aagum.")
+st.write("Move the sliders to update the predicted price.")
 
 values = {
     "MedInc": st.slider("Median income (x $10,000)", 0.5, 15.0, 4.0),
